@@ -1,7 +1,6 @@
 ## 괄호의 위치
+* BSD
 ```
-//BSD
-
 if (expression)
 {
     sentence
