@@ -2,7 +2,7 @@
 ```
 //BSD
 
-if(expression)
+if (expression)
 {
         sentence
 }
